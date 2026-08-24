@@ -1,0 +1,44 @@
+# ============================================================
+# NEXUS-M V2 — Requirements
+# ============================================================
+
+# --- Web Framework ---
+fastapi
+uvicorn[standard]
+python-multipart
+jinja2
+
+# --- PyTorch (CPU build; swap index URL for CUDA if needed) ---
+torch
+torchvision
+torchaudio
+
+# --- Pretrained Transformers (ViT-B/16, DistilBERT, etc.) ---
+transformers
+accelerate
+huggingface-hub
+
+# --- Audio ---
+openai-whisper
+librosa
+soundfile
+
+# --- Vision / Image ---
+opencv-python
+pillow
+
+# --- OCR (optional) ---
+pytesseract
+
+# --- Data Science ---
+numpy
+pandas
+scikit-learn
+scipy
+
+# --- Visualization ---
+matplotlib
+seaborn
+
+# --- Utilities ---
+tqdm
